@@ -22,9 +22,14 @@
       </nav>
     </div>
     <div class="hero-copy">
-      <h1>O ônibus vem<br>ou não vem?</h1>
-      <p>Pergunta pra Nena. Você diz de onde sai e pra onde vai em São Sebastião, e ela responde qual ônibus pegar e a que horas.</p>
-      <p class="status">Em breve no WhatsApp, de graça.</p>
+      <div>
+        <p class="hello">O ônibus vem ou não vem?</p>
+        <h1>Oi! Eu sou<br>a Nena.</h1>
+        <p>Me diz de onde você sai e pra onde vai em São Sebastião, que eu te falo qual ônibus pegar e a que horas. Pode escrever do seu jeito ou mandar áudio.</p>
+        <p class="status">Em breve no WhatsApp, de graça.</p>
+        <p class="ai-note">Sou uma assistente com inteligência artificial.</p>
+      </div>
+      <img class="hero-nena" src="img/nena.jpg" width="640" height="640" alt="Desenho da Nena, uma mulher caiçara sorridente com coque afro e scrunchie amarelo, acenando com o celular na mão.">
     </div>
   </div>
   <div class="shore" aria-hidden="true">
@@ -36,8 +41,8 @@
 <main class="on-sand">
   <section class="wrap ask" id="como-funciona">
     <div>
-      <h2>Escreve do seu jeito ou manda um áudio</h2>
-      <p class="ask-intro">Não precisa saber o nome da linha nem baixar outro aplicativo. Escolha um exemplo pra ver como a Nena responde.</p>
+      <h2>É só perguntar, como você perguntaria pra uma amiga</h2>
+      <p class="ask-intro">Não precisa saber o nome da linha nem baixar outro aplicativo. Toca num exemplo pra ver como eu respondo.</p>
       <div class="questions">
         <button type="button" data-conversa="agora" aria-pressed="true">Que ônibus eu pego agora?</button>
         <button type="button" data-conversa="depois" aria-pressed="false">Preciso chegar às 8h. Que horas eu saio?</button>
@@ -45,6 +50,7 @@
       </div>
     </div>
     <div>
+      <div class="chat-head"><img src="img/nena.jpg" width="48" height="48" alt=""><div><b>Nena</b><span>assistente de ônibus</span></div></div>
       <div class="chat" id="conversa" role="log" aria-label="Conversa de exemplo">
         <p class="msg me">Tô no Centro, quero ir pra Juquehy</p>
         <p class="msg nena">O ônibus passa em 19 min. Até o ponto são 6 min a pé, então dá pra sair em até 13 min.</p>
@@ -55,15 +61,30 @@ Você chega lá pelas 15:50, uns 1h50min de viagem.</p>
     </div>
   </section>
 
+  <section class="story" aria-labelledby="um-dia">
+    <div class="wrap">
+      <h2 id="um-dia">Um dia com a Nena</h2>
+      <p class="story-intro">A Nena dos cartazes é caiçara, pega ônibus todo dia e sabe os horários de cor. Por isso todo mundo pergunta pra ela.</p>
+    </div>
+    <ol class="day">
+      <li><img src="img/cap1-5h50-ponto.jpg" width="720" height="720" loading="lazy" alt="A Nena no ponto ao amanhecer, com um copo de café, vendo o ônibus chegar."><p><b>5h50, Boiçucanga.</b> O ônibus vem ou não vem?</p></li>
+      <li><img src="img/cap2-8h-padaria.jpg" width="720" height="720" loading="lazy" alt="Na padaria, a Nena aponta o caminho para uma turista perdida com mapa e mala."><p><b>8h, padaria.</b> A turista chegou agora e não sabe qual ônibus pegar.</p></li>
+      <li><img src="img/cap3-12h-maresias.jpg" width="720" height="720" loading="lazy" alt="A Nena gargalha olhando no celular a foto da turista feliz na praia com uma prancha."><p><b>12h, Maresias.</b> Pegou onda e pegou o busão certo.</p></li>
+      <li><img src="img/cap4-17h-mercado.jpg" width="720" height="720" loading="lazy" alt="A Nena sai do mercado com sacolas cheias, conferindo a hora no celular."><p><b>17h, mercado.</b> Sacola cheia, volta sem estresse.</p></li>
+      <li><img src="img/cap5-18h40-atrasou.jpg" width="720" height="720" loading="lazy" alt="A Nena brava no ponto, de braços cruzados, batendo o pé porque o ônibus atrasou."><p><b>18h40.</b> Atrasou? Calma, tem o próximo.</p></li>
+      <li><img src="img/cap6-21h-volta.jpg" width="720" height="720" loading="lazy" alt="A Nena sorri na janela do ônibus, à noite, falando com a mãe no celular, com a lua sobre o mar."><p><b>21h, volta pra casa.</b> Comeu bem? Agora é só voltar.</p></li>
+    </ol>
+  </section>
+
   <section class="wrap know">
-    <h2>Bom saber antes de sair</h2>
+    <h2>Combinados antes de sair</h2>
     <dl>
-      <dt>Os horários são os programados</dt>
-      <dd>A Nena não acompanha o ônibus em tempo real. Trânsito e chuva podem atrasar, então chegue ao ponto com uma folga.</dd>
+      <dt>Eu sigo a tabela de horários</dt>
+      <dd>Não vejo o ônibus em tempo real. Trânsito e chuva podem atrasar, então chega no ponto com uma folguinha.</dd>
       <dt>Só dentro de São Sebastião</dt>
-      <dd>Ela conhece os ônibus municipais. Viagens para outras cidades ficam de fora.</dd>
-      <dt>É uma inteligência artificial</dt>
-      <dd>Ela pode entender errado o nome de um lugar. Confira a origem e o destino antes de sair.</dd>
+      <dd>Conheço os ônibus municipais. Viagens para outras cidades ficam de fora.</dd>
+      <dt>Sou uma inteligência artificial</dt>
+      <dd>Posso entender errado o nome de um lugar. Confere a origem e o destino antes de sair.</dd>
     </dl>
   </section>
 
